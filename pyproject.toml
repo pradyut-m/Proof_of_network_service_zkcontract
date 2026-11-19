@@ -1,0 +1,12 @@
+[project]
+name = "zkcontract"
+version = "0.1.0"
+description = "Exact compiler from bounded network-service contracts to R1CS (Section V of the TDSC paper)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "numpy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

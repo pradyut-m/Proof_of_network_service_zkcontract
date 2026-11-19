@@ -1,0 +1,5 @@
+N,encoding,constraints,compile_s,setup_s,prove_s,verify_ms,peak_rss_mb,proof_bytes
+32,counting,2229,0.02,0.99,0.147,16.4,191,256
+32,sorting,7776,0.05,3.28,0.342,7.4,205,256
+64,counting,4439,0.03,1.66,0.3,16.5,197,256
+64,sorting,21152,0.2,6.7,1.055,10.6,266,256

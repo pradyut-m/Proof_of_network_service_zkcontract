@@ -1,0 +1,8 @@
+{
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "cores": 2,
+ "ram_gb": 7.8,
+ "os": "Linux 6.18.44-fc-v378",
+ "node": "v22.23.4",
+ "python": "3.13.18"
+}
